@@ -1,0 +1,27 @@
+[hook] In this town,
+[cake] your tenth birthday cake picks your superpower.
+[price1] No swaps. No returns.
+[price2] You keep it forever.
+[world1] Chocolate cake: super strength.
+[world2] Strawberry: you can fly.
+[lemon] Lemon: you run faster than a cheetah.
+[cheese] Cheesecake kids do everyone's homework.
+[rule1] And there's only one rule: never choose the cake yourself.
+[rule2] The cake chooses you.
+[hero1] Me? I got the cake nobody wanted.
+[hero2] Burnt. Lopsided. One candle, bent.
+[hero3] My power? I can whistle.
+[hero4] One note. That's it.
+[planted1] Grandpa said, Powers are loud.
+[planted2] Candles are quiet. Remember that.
+[event1] Then one night,
+[event2] the Sweet Tooth came.
+[crisis1] It licked the strong kid's power away.
+[crisis2] Then the flying kid. Then the fast one.
+[crisis3] One lick, and gone.
+[crisis4] Everyone ran.
+[turn1] I had one power. The worst one.
+[turn2] So I whistled.
+[twist] And its candles went out. One by one.
+[callback1] In this town, the cake picks your power.
+[callback2] Mine picked it perfectly.
